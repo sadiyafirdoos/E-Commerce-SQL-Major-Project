@@ -65,6 +65,3 @@ This dataset is suitable for demonstrating SQL syntax and analytical query desig
 - `ecommerce_sales_customer_analytics.sql` — complete database setup, sample data, validation checks and 23 analytical query sections.
 - `README.md` — project description, schema, skills, run instructions and limitations.
 - `portfolio_descriptions.txt` — suggested CV, LinkedIn and GitHub descriptions.
-
-## Portfolio note
-Describe this accurately as a self-directed SQL analytics project. Do not claim production deployment, real-company data, measured business impact or profit analysis.
